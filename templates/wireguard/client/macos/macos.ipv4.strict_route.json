@@ -140,7 +140,8 @@
           ],
           "persistent_keepalive_interval": 25
         }
-      ]
+      ],
+      "on_demand": false
     }
   ],
   "inbounds": [
