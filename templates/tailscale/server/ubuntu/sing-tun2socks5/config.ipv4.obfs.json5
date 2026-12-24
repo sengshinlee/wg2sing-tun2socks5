@@ -54,6 +54,11 @@
       "advertise_routes": [],                            // CIDR prefixes to advertise into the Tailscale network as reachable through the current node
       "advertise_exit_node": true,                       // Indicates whether the node should advertise itself as an exit node
       "advertise_tags": [],                              // Tags to advertise for this node, for ACL enforcement purposes
+      "derp_dialer": {},                                 // Dial Fields used to connect to DERP servers
+      "derp_region": 0,                                  // The ID of the DERP region to use as the home region
+      "derp_servers": [],                                // Custom DERP servers to use as the home region
+      "disable_control_derp_servers": false,             // Ignore the DERP regions provided by the coordination server
+      "wireguard_dialer": {},                            // Dial Fields used for direct connections to other nodes
       "listen_port": 0,                                  // The UDP port to listen on for WireGuard and peer-to-peer traffic, which is automatically selected by default
       "relay_server_port": 0,                            // The port to listen on for incoming relay connections from other Tailscale nodes
       "relay_server_static_endpoints": [],               // Static endpoints to advertise for the relay server
