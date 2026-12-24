@@ -131,13 +131,11 @@
       "private_key": "YOUR_CLIENT_PRIVATE_KEY",
       "peers": [
         {
+          "tag": "macos.ipv4",
           "address": "YOUR_SERVER_DOMAIN_OR_PUBLIC_IPV4",
           "port": 51820,
           "public_key": "YOUR_SERVER_PUBLIC_KEY",
           "pre_shared_key": "YOUR_CLIENT_PRESHARED_KEY",
-          "allowed_ips": [
-            "0.0.0.0/0"
-          ],
           "persistent_keepalive_interval": 25
         }
       ],
